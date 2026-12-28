@@ -25,3 +25,11 @@ secrets.json
 # Local dependencies and caches
 node_modules/
 .cache/
+
+# Local mockups
+/photo_2026-12-28_22-38-23.jpg
+/photo_2026-12-28_22-38-24.jpg
+/photo_2026-12-28_22-38-30 (2).jpg
+/photo_2026-12-28_22-38-30.jpg
+/photo_2026-12-28_22-51-20.jpg
+/photo_2026-12-28_22-51-24.jpg
