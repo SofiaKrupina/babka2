@@ -1,0 +1,10 @@
+@media screen and (max-width: 600px) {
+  .hero_title {
+    font-size: 16vw;
+    gap: 0.2rem;
+  }
+  .box {
+    width: 4rem;
+    height: 4rem;
+  }
+}
